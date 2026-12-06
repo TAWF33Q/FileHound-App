@@ -1,0 +1,16 @@
+﻿FileHound — Smart Local File Search
+تصميم وتنفيذ DesignStore · من الفكرة إلى التطبيق
+Designed & developed by DesignStore · From idea to app
+
+جميع الحقوق محفوظة لـ DesignStore © 2026
+© 2026 DesignStore. All rights reserved.
+
+هذا البرنامج وشعاره وتصميمه ملك لـ DesignStore. يُسمح بتثبيته واستخدامه، ولا يجوز نسخه
+أو إعادة توزيعه أو تعديله أو بيعه دون إذن كتابي من DesignStore.
+
+This software, its logo and design are the property of DesignStore. You may install and use it;
+copying, redistribution, modification or resale without written permission from DesignStore is not permitted.
+
+Third-party components keep their own licenses — see THIRD-PARTY-NOTICES.md.
+
+
