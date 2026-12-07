@@ -8,7 +8,7 @@
 **اعثر على أي ملف في جهازك — بالاسم أو بالكلمة أو بالمعنى، حتى داخل الصور والأرشيفات. يعمل دون إنترنت.**<br>
 *Find any file on your PC — by name, by word or by meaning, even inside images and archives. Fully offline.*
 
-[![Download](https://img.shields.io/github/v/release/TAWF33Q/FileHound-App?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%C2%B7%20Download&style=for-the-badge&color=1A73D9)](https://github.com/TAWF33Q/FileHound-App/releases/latest)
+[![Download](https://img.shields.io/github/v/release/TAWF33Q/FileHound-App?label=Download&style=for-the-badge&color=1A73D9)](https://github.com/TAWF33Q/FileHound-App/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-2E9D6A?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/100%25-Offline-E0892E?style=for-the-badge)
 
